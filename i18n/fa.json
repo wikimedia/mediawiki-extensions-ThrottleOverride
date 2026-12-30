@@ -38,5 +38,6 @@
 	"throttleoverride-log-type-emailuser": "ایمیل کاربر",
 	"throttleoverride-validation-ipinvalid": "نشانی آی‌پی یا بازهٔ نشانی آی‌پی نامعتبر است.",
 	"throttleoverride-validation-rangedisabled": "توانایی برای ایجاد معافیت‌های گاز در محدوده‌های آدرس آی‌پی غیرفعال شده است.",
-	"throttleoverride-validation-rangetoolarge": "معافیت‌های دریچه گاز بیش از محدوده آی‌پی بزرگتر از $1 مجاز نیستند."
+	"throttleoverride-validation-rangetoolarge": "معافیت‌های دریچه گاز بیش از محدوده آی‌پی بزرگتر از $1 مجاز نیستند.",
+	"throttleoverride-validation-expiryinvalid": "تاریخ انقضای نامعتبر."
 }
